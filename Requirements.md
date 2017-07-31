@@ -16,16 +16,16 @@ The system administrator is set at the database level.
 Login for registered users (by unique combination of login / password).
 
 Anonymous user can:    
-    * Authenticate in the system.
+- Authenticate in the system.
 
 User can:    
-    * Create categories / subcategories for storing files (music, movies, etc.);    
-    * Upload any files to the server;    
-    * Upload any files from the server;    
-    * Have the ability to listen to audio files;    
-    * Have the ability to view a video file;    
-    * Have the opportunity to see the photo;    
-    * Provide access to the file to another user.
+- Create categories / subcategories for storing files (music, movies, etc.);    
+- Upload any files to the server;    
+- Upload any files from the server;    
+- Have the ability to listen to audio files;    
+- Have the ability to view a video file;    
+- Have the opportunity to see the photo;    
+- Provide access to the file to another user.
 
 When new user has registered, it automatically creates the folders "audio", "video" and "photo".
 The user can only access uploaded files by himself or by the ones to which other users have access.
@@ -45,11 +45,11 @@ Main page consist of:
 
 * Logo;
 * Top navigation menu;
-* Form of interface language choice (EN \ RU);
+* Form of interface language choice (EN / RU);
 * Footer;
-* Authorization form / Exit link.
+* Authorization form / exit link.
 * The design of the remaining pages of the system should be executed in a unified style.
 
 ## 5 Localization
 
-The system should work correctly with Russian and English. Essential elements in the interface must be localized. The page header should have a trigger to change the interface language (RU \ EN links).
+The system should work correctly with Russian and English. Essential elements in the interface must be localized. The page header should have a trigger to change the interface language (EN / RU links).
