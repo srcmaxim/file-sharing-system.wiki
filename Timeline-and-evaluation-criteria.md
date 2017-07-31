@@ -1,5 +1,3 @@
-# Timeline and evaluation criteria
-
 * The quality of the source code.
 * The quality of the executable module.
 * Compliance with the formulation of the task and other requirements.
