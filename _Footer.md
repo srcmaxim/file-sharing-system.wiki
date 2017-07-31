@@ -1,1 +1,1 @@
-[Go to home](https://github.com/srcmaxim/file-sharing-system/wiki/)
+[Go to home](https://github.com/srcmaxim/file-sharing-system/wiki)
