@@ -1,5 +1,3 @@
-# Stages of development
-
 **Week** 1 
 * Selection and coordination of development tools,
 * Design of the system presented in UML
