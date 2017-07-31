@@ -1,5 +1,3 @@
-# Architectural requirements
-
 - The logic of the application must be implemented at the service level, with the possibility of its
 Use through other interfaces, for example, web-services.
 - The application must correctly handle errors (entering incorrect data, filling in
