@@ -1,4 +1,4 @@
-# [File sharing system](https://github.com/srcmaxim/file-sharing-system/wiki/home)
+# [File sharing system](https://github.com/srcmaxim/file-sharing-system/wiki)
 ## [1. Requirements](https://github.com/srcmaxim/file-sharing-system/wiki/requirements)
 ## [2. Architectural requirements](https://github.com/srcmaxim/file-sharing-system/wiki/architectural-requirements)
 ## [3. Stages of development](https://github.com/srcmaxim/file-sharing-system/wiki/stages-of-development)
