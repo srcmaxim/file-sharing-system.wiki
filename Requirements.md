@@ -1,5 +1,3 @@
-# Requirements
-
 ## 1 Main requirements
 
 ### 1.1 Authentication:
